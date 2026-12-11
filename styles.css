@@ -165,3 +165,16 @@
   border-radius: 0;
   background: transparent;
 }
+
+.footer {
+  margin-top: 72px;
+  padding: 48px 44px 28px;
+  background: #eef3f6;
+  border: 1px solid #d5e0e7;
+  border-radius: 24px;
+}
+.footer-contact .eyebrow { margin-bottom: 12px; }
+.footer .copyright { border-top-color: #d5e0e7; }
+@media (max-width: 850px) {
+  .footer { padding: 32px 22px 20px; }
+}
