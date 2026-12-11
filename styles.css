@@ -205,6 +205,12 @@
 .intro h2,
 .intro h2 em { color: #000; }
 .intro { padding-top: 48px; padding-bottom: 20px; }
+@media (min-width: 851px) {
+  .thermal-panel figure {
+    justify-self: end;
+    margin-right: 22px;
+  }
+}
 @media (max-width: 560px) {
   .intro { padding-top: 32px; }
 }
