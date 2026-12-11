@@ -185,9 +185,17 @@
   line-height: 1.15;
 }
 @media (max-width: 850px) {
-  .brand img { width: 48px; height: 48px; }
-  .brand span { font-size: 15px; }
-  .nav-cta { padding: 9px 12px; font-size: 13px; }
+  .topbar { flex-wrap: nowrap; align-items: center; gap: 8px; }
+  .brand { flex: 1 1 auto; min-width: 0; gap: 8px; }
+  .brand img { width: 36px; height: 36px; flex: 0 0 auto; }
+  .brand span { min-width: 0; font-size: 14px; line-height: 1.15; }
+  .nav-cta { margin-left: 0; padding: 8px 10px; font-size: 12px; }
+}
+@media (max-width: 330px) {
+  .brand img { width: 32px; height: 32px; }
+  .brand span { font-size: 12px; }
+  .nav-cta { font-size: 11px; padding: 7px 8px; }
+  .nav-cta span { margin-left: 4px; }
 }
 .footer-contact .eyebrow { margin-bottom: 12px; }
 .footer .copyright { border-top-color: #d5e0e7; }
