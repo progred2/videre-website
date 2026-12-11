@@ -90,7 +90,15 @@
 .thermal-panel figure{width:fit-content;max-width:100%;justify-self:center;line-height:0}
 .thermal-panel img{display:block;width:auto;height:auto;max-width:100%;max-height:360px;object-fit:contain;background:transparent;border-radius:12px}
 
+.nav-cta { white-space: nowrap; flex: 0 0 auto; }
+.topbar { min-width: 0; }
+.brand { min-width: 0; }
+
 @media (max-width: 850px) {
+  .topbar { height: auto; min-height: 72px; gap: 12px; }
+  .nav-cta { padding: 10px 14px; font-size: 14px; }
+  .nav-cta span { margin-left: 6px; }
+  .brand b { letter-spacing: 0.06em; font-size: 18px; }
   .hero {
     grid-template-columns: 1fr;
     min-height: 0;
