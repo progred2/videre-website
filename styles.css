@@ -204,7 +204,10 @@
 }
 .intro h2,
 .intro h2 em { color: #000; }
-.intro { padding-bottom: 20px; }
+.intro { padding-top: 48px; padding-bottom: 20px; }
+@media (max-width: 560px) {
+  .intro { padding-top: 32px; }
+}
 #technology { padding-top: 24px; }
 #channels { padding-bottom: 8px; }
 .clinical { margin-top: 20px; }
