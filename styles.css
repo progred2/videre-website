@@ -142,11 +142,17 @@
   .process-card p { max-width: none; font-size: 16px; }
 }
 
+.city { gap: 12px; }
 .city-mark {
-  width: auto;
-  height: auto;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
   border-radius: 0;
   background: transparent;
+  color: #18384f;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1;
 }
 .contact-item,
 .contact-item:hover {
@@ -165,6 +171,17 @@
   flex-basis: auto;
   border-radius: 0;
   background: transparent;
+}
+.contact-icon.mail,
+.contact-icon.vk {
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
 }
 
 .footer {
@@ -197,7 +214,7 @@
   .nav-cta { font-size: 11px; padding: 7px 8px; }
   .nav-cta span { margin-left: 4px; }
 }
-.footer-contact .eyebrow { margin-bottom: 12px; }
+.footer-contact .eyebrow { margin-bottom: 0; }
 .footer .copyright { border-top-color: #d5e0e7; }
 @media (max-width: 850px) {
   .footer { padding: 32px 22px 20px; }
