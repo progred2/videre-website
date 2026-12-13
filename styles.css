@@ -241,7 +241,7 @@
 .problem-heading h2{margin:0;font-size:clamp(30px,3.3vw,44px);line-height:1.2;letter-spacing:-.04em;font-weight:500;color:#102d45}
 .problem-heading h2 em{font-style:normal;color:#d96331}
 .problem-heading>p:last-child{max-width:700px;margin:14px 0 0;color:var(--muted);font-size:17px;line-height:1.7}
-.problem-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.problem-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .problem-stat{min-height:180px;padding:22px 20px;border:1px solid #d5e0e7;border-radius:17px;background:linear-gradient(145deg,#fff,#f1f5f7);box-shadow:0 8px 24px #18394e0b}
 .problem-stat strong{display:block;color:#153b56;font-size:clamp(31px,3vw,42px);line-height:1.05;font-weight:600;letter-spacing:-.04em}
 .problem-stat strong small{font-size:.55em;font-weight:500}
