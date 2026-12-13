@@ -309,3 +309,12 @@
   .problem-takeaway{margin-top:16px;padding:15px 16px}
   .problem-takeaway{font-size:15px}
 }
+.problem-stat strong{white-space:nowrap}
+@media(max-width:560px){
+  .problem-stat{padding:16px 10px}
+  .problem-stat strong{font-size:26px}
+  .audience-grid{gap:8px}
+  .audience-item{gap:6px;padding:10px 8px}
+  .audience-item span{font-size:11px}
+  .audience-item h3{font-size:12px;letter-spacing:-.03em}
+}
