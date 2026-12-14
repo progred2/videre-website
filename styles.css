@@ -318,3 +318,49 @@
   .audience-item span{font-size:11px}
   .audience-item h3{font-size:12px;letter-spacing:-.03em}
 }
+
+
+/* Четвертая плашка в блоке «Проблематика» */
+.problem-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.problem-stat .problem-label{font-size:clamp(23px,2.1vw,30px);line-height:1.15;letter-spacing:-.03em;font-weight:500}
+@media(max-width:900px){.problem-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.problem-stats{grid-template-columns:1fr 1fr}}
+
+/* Problem cards: consistent, compact heading typography and soft individual colors */
+.problem-stat strong,
+.problem-stat .problem-label {
+  display: block;
+  color: #153b56;
+  font-size: clamp(20px, 1.8vw, 26px);
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.problem-stat strong small {
+  font-size: 1em;
+  font-weight: inherit;
+}
+.problem-stats .problem-stat:nth-child(1) {
+  background: #f0f5f8;
+  border-color: #dce7ed;
+}
+.problem-stats .problem-stat:nth-child(2) {
+  background: #f0f6f0;
+  border-color: #dce9dc;
+}
+.problem-stats .problem-stat:nth-child(3) {
+  background: #faf2eb;
+  border-color: #eee1d5;
+}
+.problem-stats .problem-stat:nth-child(4) {
+  background: #f3f0f8;
+  border-color: #e4dfee;
+}
+@media(max-width:560px) {
+  .problem-stat strong,
+  .problem-stat .problem-label {
+    font-size: 20px;
+  }
+}
