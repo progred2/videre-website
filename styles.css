@@ -375,3 +375,15 @@
   font-weight: 400;
   letter-spacing: 0;
 }
+@media (min-width: 851px) {
+  .hero {
+    align-items: start;
+    min-height: 0;
+  }
+  .hero h1 {
+    margin-top: 0;
+  }
+  .hero-visual {
+    width: 90%;
+  }
+}
