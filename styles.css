@@ -364,22 +364,9 @@
     font-size: 20px;
   }
 }
-.hero-idea {
-  max-width: 460px;
-  margin: 18px 0 0;
-  color: #102d45;
-  font-size: 22px;
-  line-height: 1.35;
-  letter-spacing: -0.03em;
-  font-weight: 500;
+.hero .lead {
+  line-height: 1.55;
 }
-.hero-idea strong {
-  font-weight: 500;
-}
-@media (max-width: 560px) {
-  .hero-idea {
-    max-width: none;
-    margin-top: 14px;
-    font-size: 17px;
-  }
+.lead strong {
+  font-weight: 400;
 }
