@@ -364,3 +364,25 @@
     font-size: 20px;
   }
 }
+.hero-idea {
+  max-width: 590px;
+  margin: 22px 0 0;
+  padding: 14px 16px;
+  border-left: 4px solid #e96e38;
+  border-radius: 0 12px 12px 0;
+  background: #fff;
+  color: #17364d;
+  font-size: 18px;
+  line-height: 1.45;
+  font-weight: 500;
+}
+.hero-idea strong {
+  font-weight: 500;
+}
+@media (max-width: 560px) {
+  .hero-idea {
+    margin-top: 16px;
+    padding: 12px 14px;
+    font-size: 15px;
+  }
+}
